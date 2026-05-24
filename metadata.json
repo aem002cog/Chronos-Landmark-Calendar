@@ -1,0 +1,6 @@
+{
+  "name": "Chronos Landmark Calendar",
+  "description": "A refined 2026 production calendar tracking historical landmarks and their importance for twin channels, highlighting key date events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
